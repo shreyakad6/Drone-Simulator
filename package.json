@@ -1,0 +1,13 @@
+{
+  "name": "drone-simulator",
+  "version": "1.0.0",
+  "description": "AAA Autonomous Drone Simulator",
+  "scripts": {
+    "start": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && .\\venv\\Scripts\\python.exe -m uvicorn main:app --reload --port 8000"
+  },
+  "dependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
